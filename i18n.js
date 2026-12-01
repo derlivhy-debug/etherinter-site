@@ -1,0 +1,291 @@
+/**
+ * Ether International Limited — Bilingual Corporate Copy (EN / 中文)
+ * Written in a calm, understated Hong Kong trading & procurement voice.
+ */
+window.ETHER_I18N = {
+  en: {
+    metaTitle: "Ether International Limited | Hong Kong China Sourcing & Procurement",
+    brandMain: "ETHER INTERNATIONAL",
+    brandSub: "HONG KONG",
+    navAbout: "About",
+    navServices: "What We Do",
+    navTerms: "How We Work",
+    navSectors: "Sectors",
+    navContact: "Contact",
+    menuOpen: "Menu",
+    menuClose: "Close",
+
+    heroKicker: "Ether International Limited · Hong Kong",
+    heroTitle: "China Sourcing and Supply Chain Management.",
+    heroLead:
+      "Registered in Hong Kong, Ether International Limited connects overseas brands and wholesalers directly with manufacturers across mainland China, handling supplier verification, sampling, production follow-up, quality inspection, and international freight.",
+    heroCtaPrimary: "Contact Us",
+    heroCtaSecondary: "How We Work",
+
+    aboutLabel: "About",
+    aboutNote: "Hong Kong corporate standing with direct mainland factory reach.",
+    aboutHeadline: "Operating from Hong Kong to represent buyers directly on the factory floor.",
+    aboutP1:
+      "For overseas brands and wholesalers buying from China, the main operational risks lie in separating genuine factories from trading intermediaries, maintaining specification accuracy across time zones, and keeping bulk production consistent with approved samples.",
+    aboutP2:
+      "Registered in Hong Kong, Ether International Limited works strictly on the buyer's side. We engage directly with manufacturers across Guangdong, Zhejiang, and Jiangsu, disclose original ex-factory pricing, accept no supplier rebates, and manage each order from sampling through dispatch.",
+    aboutCaptionLeft: "Sample evaluation, hardware review, and packaging checks prior to mass production.",
+    aboutCaptionRight: "Southern China Desk",
+    fact1Title: "Corporate Entity",
+    fact1Val: "Ether International Limited (Hong Kong SAR)",
+    fact2Title: "Commercial Terms",
+    fact2Val: "Original factory pricing disclosed, zero supplier kickbacks",
+    fact3Title: "Working Hours",
+    fact3Val: "Bilingual English & Mandarin team (GMT+8)",
+
+    servicesLabel: "What We Do",
+    servicesNote: "Procurement execution from supplier search through final shipment.",
+    servicesHeadline: "Procurement services across sourcing, sampling, production, inspection, and shipping.",
+    svc1Title: "Factory Sourcing & Verification",
+    svc1Desc:
+      "We locate manufacturers directly through China's domestic trade channels rather than export reseller listings. Business scope, production capability, realistic lead times, and minimum order quantities are checked before we put a quote in front of you.",
+    svc2Title: "Sampling & Specification Review",
+    svc2Desc:
+      "We coordinate custom logos, material swatches, and structural packaging across shortlisted factories. Samples are gathered locally, reviewed against your brief, and sent together in one consolidated courier parcel.",
+    svc3Title: "Production Follow-Up & Inspection",
+    svc3Desc:
+      "Once a sample is signed off, we track workshop schedules through production and check finished goods before final balance payment is released. Inspection records are shared as raw, unedited photos and video.",
+    svc4Title: "Packaging & Multi-Factory Consolidation",
+    svc4Desc:
+      "Many retail products require components or printed packaging from more than one factory. We coordinate box printing, labels, barcode prep, and consolidation prior to export so inventory arrives ready for your warehouse or 3PL.",
+    svc5Title: "Freight & Customs Coordination",
+    svc5Desc:
+      "We arrange FOB handover, air freight, or consolidated ocean DDP shipments through established freight forwarders to Australia, the United Kingdom, Europe, and North America. Freight is passed through cleanly at forwarder cost.",
+
+    termsLabel: "How We Work",
+    termsHeadline: "Transparent factory pricing and clear commercial terms.",
+    termsIntro:
+      "Ether International operates with separate factory pricing and service fees. All commercial terms and fee rates are agreed in writing before work begins.",
+    term1Title: "Open Factory Quotes",
+    term1Desc:
+      "You see the manufacturer's actual ex-factory price, MOQ, and lead time alongside our separate service fee. We do not mark up unit prices quietly or collect commissions from factories.",
+    term2Title: "Project Search or Commission Basis",
+    term2Desc:
+      "Initial factory shortlisting can be run as a fixed-fee sourcing project (credited toward production), while bulk production orders are managed on an agreed percentage of verified ex-factory value depending on order scale and complexity.",
+    term3Title: "Milestone Payments & Formal Invoicing",
+    term3Desc:
+      "Commercial invoices and agreements are issued by Ether International Limited in Hong Kong. Production follows standard trade terms: deposit to begin manufacturing, with final balance settled only after pre-shipment inspection is approved.",
+
+    sectorsLabel: "Sectors",
+    sectorsNote: "Light manufacturing clusters across the Pearl River Delta and Yangtze River Delta.",
+    sectorsHeadline: "Core consumer, packaging, and commercial product categories.",
+    sec1Title: "Custom Retail & Food Packaging",
+    sec1Region: "Wenzhou · Dongguan",
+    sec1Desc: "Branded coffee bags and takeaway cups, rigid gift boxes, corrugated mailers, fabric pouches, ribbons, and paper inserts.",
+    sec2Title: "Pet Accessories & Hardware",
+    sec2Region: "Dongguan · Yiwu",
+    sec2Desc: "Printed harnesses, waterproof PVC and TPU collars, custom cast metal hardware, leashes, travel accessories, and soft bedding.",
+    sec3Title: "Fitness, Yoga & Studio Goods",
+    sec3Region: "Zhejiang · Jiangsu",
+    sec3Desc: "Custom studio grip socks, natural cork mats and blocks, resistance bands, branded totes, and boutique gym props.",
+    sec4Title: "Homeware & Hospitality",
+    sec4Region: "Foshan · Chaozhou · Ningbo",
+    sec4Desc: "Stoneware ceramics, glassware, modular storage goods, silicone kitchenware, and soft furnishings for retail and hospitality.",
+    sec5Title: "Commercial Signage & Displays",
+    sec5Region: "Shenzhen · Zhongshan",
+    sec5Desc: "Custom LED neon store signs, acrylic counter stands, retail display fixtures, and branded event installations from low minimums.",
+    sec6Title: "Apparel Basics & Brand Merch",
+    sec6Region: "Guangzhou · Hangzhou",
+    sec6Desc: "Heavyweight cotton basics, headwear, canvas bags, woven labels, and promotional kits for independent consumer labels.",
+
+    logisticsEyebrow: "Cross-Border Delivery",
+    logisticsTitle: "Consolidated air and ocean shipping built for current customs requirements.",
+    logisticsSub:
+      "Whether shipping trial air batches or consolidated sea freight to Australia, the UK, Europe, or North America, we coordinate proper HS classification, export documentation, and door-to-warehouse DDP delivery.",
+
+    contactLabel: "Contact",
+    contactNote: "Replies within one business day.",
+    contactHeadline: "Discuss your sourcing requirements.",
+    contactLead:
+      "You do not need finished technical drawings to start. A reference link, rough quantity, and destination country are enough for us to give you a candid view on feasibility, expected factory minimums, and approximate landed cost.",
+    officeEntityLabel: "Company",
+    officeEntityVal: "Ether International Limited (亦太国际有限公司)",
+    officeJurisLabel: "Registered In",
+    officeJurisVal: "Hong Kong SAR",
+    officeEmailLabel: "Email",
+    officeWaLabel: "WhatsApp",
+    officeHoursLabel: "Office Hours",
+    officeHoursVal: "Monday – Friday, 09:00 – 18:30 (GMT+8)",
+
+    formNameLabel: "Name *",
+    formNamePh: "Your name",
+    formEmailLabel: "Work Email *",
+    formEmailPh: "name@company.com",
+    formCompanyLabel: "Company or Website",
+    formCompanyPh: "Optional",
+    formDestLabel: "Destination Country *",
+    formDestOpt0: "Select destination",
+    formDestAU: "Australia",
+    formDestUK: "United Kingdom",
+    formDestUS: "United States",
+    formDestCA: "Canada",
+    formDestEU: "European Union",
+    formDestNZ: "New Zealand",
+    formDestOther: "Other",
+    formBriefLabel: "Product Brief *",
+    formBriefPh: "Briefly describe the item, reference link, estimated order quantity, and any logo or packaging requirements.",
+    formSubmit: "Send Inquiry",
+    formSending: "Sending...",
+    formCopyBtn: "Copy Text for Email",
+
+    msgMissingFields: "Please fill in your name, work email, destination country, and a brief product description.",
+    msgInvalidEmail: "Please enter a valid email address.",
+    msgCopied: "Copied to clipboard. You can paste and send it directly to {email}.",
+    msgSuccess: "Thank you. Your message has been received and we will respond within one business day.",
+    msgFallbackRelay: "Opening your email client to send your inquiry directly to {email}.",
+    msgMailtoCopied: "Opening your email client addressed to {email}. Your message has also been copied to your clipboard.",
+    msgMailtoOnly: "Opening your email client addressed to {email}.",
+
+    footerCompany: "Ether International Limited",
+    footerZhSub: "亦太国际有限公司 · Registered in Hong Kong SAR",
+    footerCopyHtml: "© <span id=\"yearSpan\">2026</span> Ether International Limited.",
+  },
+
+  zh: {
+    metaTitle: "亦太国际有限公司 | 香港注册中国采购与供应链服务",
+    brandMain: "亦太国际",
+    brandSub: "ETHER INTERNATIONAL · HONG KONG",
+    navAbout: "关于我们",
+    navServices: "核心业务",
+    navTerms: "合作方式",
+    navSectors: "优势品类",
+    navContact: "联系洽谈",
+    menuOpen: "菜单",
+    menuClose: "关闭",
+
+    heroKicker: "亦太国际有限公司 · 中国香港",
+    heroTitle: "中国源头采购与跨境供应链管理。",
+    heroLead:
+      "亦太国际有限公司注册于中国香港，为海外品牌商及批发商对接中国内地制造工厂，负责供应商核验、样品开发、生产跟单、出货质检及国际货运统筹。",
+    heroCtaPrimary: "联系我们",
+    heroCtaSecondary: "了解合作方式",
+
+    aboutLabel: "关于亦太",
+    aboutNote: "香港有限公司正规主体，直连中国内地核心制造产业带。",
+    aboutHeadline: "立足香港，代表采购方直接对接中国内地制造工厂。",
+    aboutP1:
+      "海外品牌及批发商在中国开展采购，常见难点在于难以辨别供应商究竟是实体工厂还是贸易中间商，以及跨时区沟通中的规格偏差与大货品控风险。",
+    aboutP2:
+      "亦太国际有限公司注册于中国香港，始终代表采购方立场开展业务，直接对接广东、浙江、江苏等核心产业带制造企业。我们向客户如实披露工厂原始出厂报价，不收取供应商返点，并从打样确认到装柜出运全程安排专人跟进。",
+    aboutCaptionLeft: "大货投产前的材质核对、配件确认与包装打样审验。",
+    aboutCaptionRight: "华南采购与品控跟进",
+    fact1Title: "注册主体",
+    fact1Val: "亦太国际有限公司（中国香港特别行政区）",
+    fact2Title: "商务原则",
+    fact2Val: "如实公开工厂出厂价，不收供应商回扣",
+    fact3Title: "沟通对接",
+    fact3Val: "中英双语专人对接（北京时间工作日）",
+
+    servicesLabel: "核心业务",
+    servicesNote: "从寻源核厂到装运交付，覆盖实际采购中的五个关键环节。",
+    servicesHeadline: "覆盖寻源、打样、生产、质检与出运的全程采购服务。",
+    svc1Title: "源头工厂筛选与核实",
+    svc1Desc:
+      "依托中国本土贸易网络与线下产业带渠道寻找真实生产商，剔除外贸平台上的转手贸易商。在向您正式报价前，先核实工厂经营范围、实际产线、真实起订量与正常交期。",
+    svc2Title: "打样跟进与样品合并",
+    svc2Desc:
+      "协助对接 Logo 印制、面料色卡及定制包装结构。多家候选工厂的样品统一寄至我们国内点位初步核验后，再打包成一单快递发往海外，省去重复的国际快递费。",
+    svc3Title: "生产进度跟踪与出货质检",
+    svc3Desc:
+      "大货确认投产后持续跟踪车间排期；出货付尾款前，对做工细节、尺寸、外箱防摔及装箱数量进行核验，并向客户提供未剪辑的原始实拍照片与视频。",
+    svc4Title: "定制包装与多厂集拼",
+    svc4Desc:
+      "许多零售商品的本体与彩盒、吊牌、条码来自不同工厂。我们统筹各环节交期并提前集拼归类，确保货物运抵海外仓库或第三方海外仓时即可直接上架入库。",
+    svc5Title: "跨境货运与清关统筹",
+    svc5Desc:
+      "配合长期合作的持牌国际货代，按需安排 FOB 交仓、空运快线或海运拼箱 DDP 双清包税门到门运输，覆盖澳大利亚、英国、欧洲及北美市场，运费按货代实价透明结算。",
+
+    termsLabel: "合作方式",
+    termsHeadline: "透明的工厂报价与规范的商务条款。",
+    termsIntro:
+      "亦太国际坚持公开工厂原始报价与独立服务费结构，所有合作条件与费用标准均在业务启动前以书面形式明确约定。",
+    term1Title: "公开工厂原价",
+    term1Desc:
+      "客户可以直接看到工厂真实的出厂报价、起订量与交期，我们的服务费单独列明，不在货值单价里偷偷加价，也不向工厂拿回扣。",
+    term2Title: "按项目寻源或按订单比例收费",
+    term2Desc:
+      "前期找厂比价可按单次寻源项目付费（正式下大货单可全额抵扣）；进入大货生产与出货管理后，按核实后的出厂货值收取事先约定比例的服务费，体量越大比例越低。",
+    term3Title: "分阶段付款与香港公司开票",
+    term3Desc:
+      "所有商业发票（PI）与合作协议均由香港亦太国际有限公司正式出具。大货遵循行业惯例：支付定金开产，尾款待出货质检通过确认后再安排结算。",
+
+    sectorsLabel: "优势品类",
+    sectorsNote: "重点覆盖珠三角与长三角成熟轻工制造带。",
+    sectorsHeadline: "重点服务的轻工消费品及商业配套品类。",
+    sec1Title: "定制包装与餐饮耗材",
+    sec1Region: "温州 · 东莞",
+    sec1Desc: "定制咖啡豆袋与外带杯、精品礼盒、瓦楞飞机盒、绒布收纳袋、丝带及随箱卡片。",
+    sec2Title: "宠物用品与五金配件",
+    sec2Region: "东莞 · 义乌",
+    sec2Desc: "印花宠物胸背带、防水 PVC/TPU 项圈牵引绳、定制防锈金属扣件、出行水碗及宠物窝垫。",
+    sec3Title: "瑜伽健身与场馆配件",
+    sec3Region: "浙江 · 江苏",
+    sec3Desc: "普拉提定制防滑袜、天然软木瑜伽垫与瑜伽砖、布艺弹力带、品牌健身包及工作室辅具。",
+    sec4Title: "家居器皿与酒店配套",
+    sec4Region: "佛山 · 潮州 · 宁波",
+    sec4Desc: "素色陶瓷餐具花器、高硼硅玻璃、居家收纳件、硅胶餐厨用品及精品民宿织物。",
+    sec5Title: "商业发光字与零售陈列",
+    sec5Region: "深圳 · 中山",
+    sec5Desc: "门店定制 LED 霓虹灯牌、亚克力台面展架、商业空间导视及活动定制陈列，支持小批量起订。",
+    sec6Title: "基础服饰与品牌周边",
+    sec6Region: "广州 · 杭州",
+    sec6Desc: "重磅纯棉基础款卫衣 T 恤、定制帽饰、帆布袋、洗水织标及品牌礼盒配套。",
+
+    logisticsEyebrow: "跨境交付",
+    logisticsTitle: "兼顾合规与成本的空运及海运拼箱交付。",
+    logisticsSub:
+      "面对当前欧美等主要市场不断收紧的清关与关税要求，我们协助客户统筹规范 HS 归类、出口单证及海空运批量 DDP 交付，发往澳大利亚、英国、欧洲与北美。",
+
+    contactLabel: "联系洽谈",
+    contactNote: "工作日 24 小时内专人回复。",
+    contactHeadline: "业务洽谈与采购询价。",
+    contactLead:
+      "初期沟通不需要非常完整的图纸。只要发来参考链接或图片、大致采购数量和目的国家，我们就能先帮您客观评估工厂起订量、可行性以及大致的落地成本范围。",
+    officeEntityLabel: "公司名称",
+    officeEntityVal: "亦太国际有限公司（Ether International Limited）",
+    officeJurisLabel: "注册地区",
+    officeJurisVal: "中国香港特别行政区",
+    officeEmailLabel: "业务邮箱",
+    officeWaLabel: "WhatsApp",
+    officeHoursLabel: "工作时间",
+    officeHoursVal: "周一至周五 09:00 – 18:30（香港时间）",
+
+    formNameLabel: "您的称呼 *",
+    formNamePh: "请填写姓名或称呼",
+    formEmailLabel: "联系邮箱 *",
+    formEmailPh: "name@company.com",
+    formCompanyLabel: "公司名称或网站",
+    formCompanyPh: "选填",
+    formDestLabel: "目的国家 / 地区 *",
+    formDestOpt0: "请选择目的国",
+    formDestAU: "澳大利亚",
+    formDestUK: "英国",
+    formDestUS: "美国",
+    formDestCA: "加拿大",
+    formDestEU: "欧盟",
+    formDestNZ: "新西兰",
+    formDestOther: "其他地区",
+    formBriefLabel: "采购需求简述 *",
+    formBriefPh: "请简单说明产品名称或参考链接、预计数量，以及是否需要定制 Logo 或包装。",
+    formSubmit: "发送需求",
+    formSending: "正在发送...",
+    formCopyBtn: "复制内容自行发邮件",
+
+    msgMissingFields: "请完整填写称呼、联系邮箱、目的国家及采购需求简述。",
+    msgInvalidEmail: "请填写格式正确的邮箱地址。",
+    msgCopied: "内容已复制到剪贴板，可直接粘贴发送至 {email}。",
+    msgSuccess: "已收到您的留言，我们会在一个工作日内回复您。",
+    msgFallbackRelay: "正在打开您的邮件客户端，发送至 {email}。",
+    msgMailtoCopied: "正在打开您的邮件客户端发送至 {email}，留言内容也已同步复制到剪贴板。",
+    msgMailtoOnly: "正在打开您的邮件客户端，发送至 {email}。",
+
+    footerCompany: "亦太国际有限公司 · Ether International Limited",
+    footerZhSub: "中国香港特别行政区注册有限公司 · etherinter.com",
+    footerCopyHtml: "© <span id=\"yearSpan\">2026</span> 亦太国际有限公司版权所有。",
+  },
+};
